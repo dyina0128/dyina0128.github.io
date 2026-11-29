@@ -3999,6 +3999,12 @@ body.download-center-page {
     font-size: 18px;
 }
 
+.status-box p strong {
+    display: inline;
+    margin: 0;
+    font-size: inherit;
+}
+
 .status-box p:last-child {
     margin-bottom: 0;
 }
