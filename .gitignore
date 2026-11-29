@@ -1,0 +1,4 @@
+# 로컬 에이전트 스킬 (사이트에 배포하지 않음)
+.agents/
+.claude/
+skills-lock.json
