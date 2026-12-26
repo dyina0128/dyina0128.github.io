@@ -15,7 +15,7 @@ if(r.ageMin!=null){if(p.age>=r.ageMin)matched.push('최소 연령 충족');else 
 if(r.ageMax!=null){if(p.age<=r.ageMax)matched.push('최대 연령 충족');else failed.push('연령 기준 초과');}
 if(r.birthYearMin!=null&&p.birthYear<r.birthYearMin)failed.push('출생연도 기준 미충족');if(r.birthYearMax!=null&&p.birthYear>r.birthYearMax)failed.push('출생연도 기준 미충족');if((r.birthYearMin!=null||r.birthYearMax!=null)&&failed.indexOf('출생연도 기준 미충족')===-1)matched.push('출생연도 기준 충족');
 if(r.requiresChildren){if(!p.children)failed.push('자녀가 있는 가구 대상');else matched.push('자녀 있는 가구');}
-if(r.childAgeMax!=null&&p.children){if(p.hasChildUnder9==='yes')matched.push('만 8세 이하 자녀 있음');else if(p.hasChildUnder9==='no')failed.push('자녀 연령 기준 미충족');else addMissing(missing,'만 8세 이하 자녀 여부 확인','decisive','eligibility');}
+if(r.childAgeMax!=null&&p.children){if(p.hasChildUnder9==='yes')matched.push('만 9세 이하 자녀 있음');else if(p.hasChildUnder9==='no')failed.push('자녀 연령 기준 미충족');else addMissing(missing,'만 9세 이하 자녀 여부 확인','decisive','eligibility');}
 if((r.childBirthYearMin!=null||r.childBirthYearMax!=null)&&p.children){if(r.childBirthYearMin===2023&&r.childBirthYearMax===2025){if(p.hasChild2023to2025==='yes')matched.push('2023~2025년생 자녀 있음');else if(p.hasChild2023to2025==='no')failed.push('자녀 출생연도 기준 불일치');else addMissing(missing,'2023~2025년생 자녀 여부 확인','decisive','eligibility');}else addMissing(missing,'자녀 출생연도 확인','decisive','eligibility');}
 if(Array.isArray(r.employmentAllowed)&&r.employmentAllowed.indexOf(p.status)===-1)failed.push('현재 경제활동 상태가 대상과 다름');else if(Array.isArray(r.employmentAllowed))matched.push('경제활동 상태 조건 일치');
 if(Array.isArray(r.housingAllowed)&&r.housingAllowed.indexOf(p.housing)===-1)failed.push('주거형태가 대상과 다름');else if(Array.isArray(r.housingAllowed))matched.push('주거형태 조건 일치');
