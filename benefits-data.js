@@ -289,11 +289,11 @@ window.BENEFITS_DATA = [
             "무관"
         ],
         "incomeLevel": "공식 공고 확인",
-        "applicationStatus": "공고 확인",
-        "applicationStart": "",
-        "applicationEnd": "",
-        "applicationType": "공식 공고 확인",
-        "summary": "에너지 취약계층의 냉난방 비용 부담을 덜어주는 제도입니다.",
+        "applicationStatus": "신청 일정",
+        "applicationStart": "2026-06-15",
+        "applicationEnd": "2026-12-31",
+        "applicationType": "온라인·방문",
+        "summary": "2026년 일반 신청은 6월 15일~12월 31일(연말 2~3일 접수 중단 예정, 정확한 날짜는 관할 센터 확인). 사용은 2027년 5월 31일까지. 등유·LPG 추가 지원 대상은 별도 신청 방법을 안내 페이지에서 확인하세요.",
         "url": "energy-voucher-guide.html",
         "keywords": [
             "에너지바우처",
@@ -301,7 +301,7 @@ window.BENEFITS_DATA = [
             "에너지 지원"
         ],
         "featured": true,
-        "officialSource": "공식 공고 확인"
+        "officialSource": "한국에너지공단"
     },
     {
         "id": "culture-card",
