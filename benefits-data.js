@@ -1,6 +1,41 @@
 /* Shared benefit data for static GitHub Pages features. */
 window.BENEFITS_DATA = [
     {
+        "id": "food-voucher",
+        "title": "2027 농식품바우처",
+        "category": "생활지원",
+        "region": "전국",
+        "district": "",
+        "targetGroups": [
+            "저소득 가구",
+            "임산부",
+            "영유아 가정",
+            "청년"
+        ],
+        "ageMin": "",
+        "ageMax": "",
+        "employment": [
+            "무관"
+        ],
+        "incomeLevel": "생계급여 수급 가구",
+        "applicationStatus": "신청 일정",
+        "applicationStart": "2026-12-21",
+        "applicationEnd": "2027-12-10",
+        "applicationType": "온라인·전화·방문",
+        "summary": "생계급여 수급 가구 중 임산부·영유아·아동·34세 이하 청년 포함 가구에 월 1인 5만 원·4인 12만 5천 원 등 지원. 2027년 12월 10일 23:59 온라인 마감. 인천 미추홀구·남동구·서해구와 경기 안양시·부천시·안산시·하남시는 미시행. 기존 이용자는 자격 유지 시 자동신청.",
+        "url": "food-voucher-guide.html",
+        "keywords": [
+            "농식품바우처",
+            "농식품 바우처",
+            "식비",
+            "먹거리 지원",
+            "생계급여",
+            "수산물"
+        ],
+        "featured": true,
+        "officialSource": "농림축산식품부·농식품바우처 공식 누리집"
+    },
+    {
         "id": "youth-account",
         "title": "청년도약계좌",
         "category": "청년",
